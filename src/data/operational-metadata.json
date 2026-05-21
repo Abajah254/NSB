@@ -1,0 +1,602 @@
+{
+  "CBD": {
+    "service_provider": "Nairobi Waste Services",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "High traffic area - schedule collections during off-peak hours",
+    "coordinates": {
+      "latitude": -1.2863575,
+      "longitude": 36.8216988
+    }
+  },
+  "KIB": {
+    "service_provider": "Community Waste Collectors",
+    "last_collection_date": "2026-03-15",
+    "next_collection_date": "2026-03-22",
+    "special_instructions": "Difficult access - need smaller collection vehicles, community involvement crucial",
+    "coordinates": {
+      "latitude": -1.3113332,
+      "longitude": 36.7890001
+    }
+  },
+  "EAS": {
+    "service_provider": "Eastleigh Waste Management",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-20",
+    "special_instructions": "Commercial-residential mix - need flexible collection schedule",
+    "coordinates": {
+      "latitude": -1.2931882,
+      "longitude": 36.8603375
+    }
+  },
+  "KAR": {
+    "service_provider": "Karen Environmental Services",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-23",
+    "special_instructions": "High segregation rate - consider recycling program",
+    "coordinates": {
+      "latitude": -1.3283746,
+      "longitude": 36.7049676
+    }
+  },
+  "LAN": {
+    "service_provider": "Langata Waste Solutions",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Near National Park - consider environmental impact",
+    "coordinates": {
+      "latitude": -1.3708746,
+      "longitude": 36.8184145
+    }
+  },
+  "WES": {
+    "service_provider": "Westlands Collection Co.",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Commercial hub - frequent collections needed",
+    "coordinates": {
+      "latitude": -1.2465281,
+      "longitude": 36.7860759
+    }
+  },
+  "KAS": {
+    "service_provider": "Kasarani Municipal Services",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-21",
+    "special_instructions": "Stadium area - event-based scheduling required",
+    "coordinates": {
+      "latitude": -1.2125169,
+      "longitude": 36.8829845
+    }
+  },
+  "EMB": {
+    "service_provider": "Embakasi Industrial Waste",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Industrial waste - special handling required",
+    "coordinates": {
+      "latitude": -1.3076101,
+      "longitude": 36.9341765
+    }
+  },
+  "DAG": {
+    "service_provider": "Dagoretti Community Cleaners",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-21",
+    "special_instructions": "Residential area - morning collections preferred",
+    "coordinates": {
+      "latitude": -1.2835913,
+      "longitude": 36.7246656
+    }
+  },
+  "RUA": {
+    "service_provider": "Ruaraka Industrial Services",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-23",
+    "special_instructions": "Mixed industrial-residential - separate collection streams",
+    "coordinates": {
+      "latitude": -1.2068595,
+      "longitude": 36.788522
+    }
+  },
+  "PAR": {
+    "service_provider": "Parklands Environmental",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Quiet zone - noise restrictions apply",
+    "coordinates": {
+      "latitude": -1.2630616,
+      "longitude": 36.8106288
+    }
+  },
+  "SC": {
+    "service_provider": "South C Municipal",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-21",
+    "special_instructions": "High-density residential - efficient routing needed",
+    "coordinates": {
+      "latitude": -1.3188367,
+      "longitude": 36.8278221
+    }
+  },
+  "SB": {
+    "service_provider": "South B Waste Management",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Medium-density - standard collection schedule",
+    "coordinates": {
+      "latitude": -1.3141724,
+      "longitude": 36.8376708
+    }
+  },
+  "PUM": {
+    "service_provider": "Pumwani Community Services",
+    "last_collection_date": "2026-03-15",
+    "next_collection_date": "2026-03-22",
+    "special_instructions": "Market area - early morning collections",
+    "coordinates": {
+      "latitude": -1.2817979,
+      "longitude": 36.8453526
+    }
+  },
+  "MAK": {
+    "service_provider": "Makadara Municipal",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-21",
+    "special_instructions": "Mixed commercial-residential - flexible timing",
+    "coordinates": {
+      "latitude": -1.2952187,
+      "longitude": 36.8718614
+    }
+  },
+  "KAM": {
+    "service_provider": "Kamukunji Waste Collectors",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Market area - frequent small collections",
+    "coordinates": {
+      "latitude": -1.2778671,
+      "longitude": 36.8617054
+    }
+  },
+  "MAT": {
+    "service_provider": "Mathare Community Initiative",
+    "last_collection_date": "2026-03-15",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Informal settlement - community-led approach",
+    "coordinates": {
+      "latitude": -1.2584151,
+      "longitude": 36.8712653
+    }
+  },
+  "HUR": {
+    "service_provider": "Huruma Environmental Group",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-20",
+    "special_instructions": "High-density - multiple collection points",
+    "coordinates": {
+      "latitude": -1.2587253,
+      "longitude": 36.8715039
+    }
+  },
+  "KAW": {
+    "service_provider": "Kawangware Community Services",
+    "last_collection_date": "2026-03-15",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Informal settlement - mobile collection units",
+    "coordinates": {
+      "latitude": -1.2784631,
+      "longitude": 36.751643
+    }
+  },
+  "KOR": {
+    "service_provider": "Korogocho Waste Collective",
+    "last_collection_date": "2026-03-14",
+    "next_collection_date": "2026-03-21",
+    "special_instructions": "Challenging terrain - specialized vehicles",
+    "coordinates": {
+      "latitude": -1.2517501,
+      "longitude": 36.8903088
+    }
+  },
+  "MUK": {
+    "service_provider": "Mukuru Slum Project",
+    "last_collection_date": "2026-03-15",
+    "next_collection_date": "2026-03-22",
+    "special_instructions": "River settlement - environmental protection needed",
+    "coordinates": {
+      "latitude": -1.3176821,
+      "longitude": 36.8767563
+    }
+  },
+  "LAI": {
+    "service_provider": "Laini Saba Community",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-23",
+    "special_instructions": "Dense settlement - narrow access roads",
+    "coordinates": {
+      "latitude": -1.3123483,
+      "longitude": 36.7961144
+    }
+  },
+  "RIV": {
+    "service_provider": "Riverside Environmental",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Waterfront area - spill prevention priority",
+    "coordinates": {
+      "latitude": -1.3120415,
+      "longitude": 36.8676185
+    }
+  },
+  "HIG": {
+    "service_provider": "Highridge Municipal",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Upscale area - premium service expected",
+    "coordinates": {
+      "latitude": -1.2556111,
+      "longitude": 36.8065531
+    }
+  },
+  "GIG": {
+    "service_provider": "Gigiri Diplomatic Services",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-25",
+    "special_instructions": "UN area - high security protocols",
+    "coordinates": {
+      "latitude": -1.2325029,
+      "longitude": 36.8072952
+    }
+  },
+  "MUT": {
+    "service_provider": "Muthaiga Elite Services",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Exclusive area - discreet service required",
+    "coordinates": {
+      "latitude": -1.3,
+      "longitude": 36.7
+    }
+  },
+  "RUN": {
+    "service_provider": "Runda Environmental",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-23",
+    "special_instructions": "Suburban estates - large collection vehicles",
+    "coordinates": {
+      "latitude": -1.2182119,
+      "longitude": 36.8089887
+    }
+  },
+  "KIT": {
+    "service_provider": "Kitisuru Green Services",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Eco-conscious area - recycling emphasis",
+    "coordinates": {
+      "latitude": -1.2403787,
+      "longitude": 36.77103
+    }
+  },
+  "LOR": {
+    "service_provider": "Loresho Community Clean",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-23",
+    "special_instructions": "Family area - child-friendly collection times",
+    "coordinates": {
+      "latitude": -1.2849159,
+      "longitude": 36.8229876
+    }
+  },
+  "SPR": {
+    "service_provider": "Spring Valley Environmental",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Green area - sustainable practices",
+    "coordinates": {
+      "latitude": -1.2533393,
+      "longitude": 36.7929369
+    }
+  },
+  "KYU": {
+    "service_provider": "Kyuna Municipal Services",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-23",
+    "special_instructions": "Quiet neighborhood - noise control",
+    "coordinates": {
+      "latitude": -1.2921,
+      "longitude": 36.8219
+    }
+  },
+  "KIL": {
+    "service_provider": "Kileleshwa Waste Solutions",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Modern apartments - bulk collection points",
+    "coordinates": {
+      "latitude": -1.2767338,
+      "longitude": 36.7879011
+    }
+  },
+  "LAV": {
+    "service_provider": "Lavington Premium Services",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-23",
+    "special_instructions": "High-end area - white-glove service",
+    "coordinates": {
+      "latitude": -1.2740678,
+      "longitude": 36.7762269
+    }
+  },
+  "KLM": {
+    "service_provider": "Kilimani Municipal",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Trendy area - modern collection methods",
+    "coordinates": {
+      "latitude": -1.2960146,
+      "longitude": 36.7817791
+    }
+  },
+  "HUR2": {
+    "service_provider": "Hurlingham Green",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-23",
+    "special_instructions": "Quiet zone - restricted collection hours",
+    "coordinates": {
+      "latitude": -1.2587253,
+      "longitude": 36.8715039
+    }
+  },
+  "UPH": {
+    "service_provider": "Upper Hill Commercial",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Business district - after-hours collections",
+    "coordinates": {
+      "latitude": -1.2941162,
+      "longitude": 36.8129064
+    }
+  },
+  "IND": {
+    "service_provider": "Industrial Area Specialists",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Heavy industry - specialized equipment",
+    "coordinates": {
+      "latitude": -1.3045352,
+      "longitude": 36.8441856
+    }
+  },
+  "BAB": {
+    "service_provider": "Baba Dogo Community",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-23",
+    "special_instructions": "Growing area - scalable service needed",
+    "coordinates": {
+      "latitude": -1.2448837,
+      "longitude": 36.8715391
+    }
+  },
+  "UMO": {
+    "service_provider": "Umoja Municipal Services",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Planned estate - organized collection routes",
+    "coordinates": {
+      "latitude": -1.2834369,
+      "longitude": 36.8928409
+    }
+  },
+  "DON": {
+    "service_provider": "Donholm Community Cleaners",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-23",
+    "special_instructions": "Middle-class area - reliable service expected",
+    "coordinates": {
+      "latitude": -1.2992254,
+      "longitude": 36.8886888
+    }
+  },
+  "BUR": {
+    "service_provider": "Buruburu Municipal",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Established area - consistent schedule",
+    "coordinates": {
+      "latitude": -1.2861866,
+      "longitude": 36.8774336
+    }
+  },
+  "ZIM": {
+    "service_provider": "Zimmerman Community",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-23",
+    "special_instructions": "Suburban development - growing demand",
+    "coordinates": {
+      "latitude": -1.2106686,
+      "longitude": 36.8963084
+    }
+  },
+  "KAH": {
+    "service_provider": "Kahawa Waste Services",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "University area - student population considerations",
+    "coordinates": {
+      "latitude": -1.22445,
+      "longitude": 36.7245487
+    }
+  },
+  "GIT": {
+    "service_provider": "Githurai Municipal",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-20",
+    "special_instructions": "High-density - frequent collections needed",
+    "coordinates": {
+      "latitude": -1.202837,
+      "longitude": 36.9168588
+    }
+  },
+  "ROY": {
+    "service_provider": "Roysambu Community Services",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Transit area - flexible scheduling",
+    "coordinates": {
+      "latitude": -1.2188396,
+      "longitude": 36.8867392
+    }
+  },
+  "MWI": {
+    "service_provider": "Mwiki Environmental",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-23",
+    "special_instructions": "Outskirts - longer routes",
+    "coordinates": {
+      "latitude": -1.2327573,
+      "longitude": 36.9332678
+    }
+  },
+  "KAN": {
+    "service_provider": "Kangemi Community Initiative",
+    "last_collection_date": "2026-03-15",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Informal settlement - community involvement",
+    "coordinates": {
+      "latitude": -1.2680073,
+      "longitude": 36.7522966
+    }
+  },
+  "WAI2": {
+    "service_provider": "Waithaka Municipal",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Residential area - standard service",
+    "coordinates": {
+      "latitude": -1.2833,
+      "longitude": 36.7166
+    }
+  },
+  "UTH": {
+    "service_provider": "Uthiru Community Cleaners",
+    "last_collection_date": "2026-03-16",
+    "next_collection_date": "2026-03-23",
+    "special_instructions": "Peri-urban - logistical challenges",
+    "coordinates": {
+      "latitude": -1.2606817,
+      "longitude": 36.7112127
+    }
+  },
+  "KWS": {
+    "service_provider": "Kawangware Stage Services",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Transit hub - high traffic considerations",
+    "coordinates": {
+      "latitude": -1.2784631,
+      "longitude": 36.751643
+    }
+  },
+  "JUN": {
+    "service_provider": "Junction Commercial",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Shopping area - retail waste patterns",
+    "coordinates": {
+      "latitude": -1.269254,
+      "longitude": 36.8326241
+    }
+  },
+  "ADA": {
+    "service_provider": "Adams Arcade Municipal",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Commercial zone - business hours coordination",
+    "coordinates": {
+      "latitude": -1.3005158,
+      "longitude": 36.7791618
+    }
+  },
+  "NGO": {
+    "service_provider": "Ngong Road Services",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Main road - traffic management needed",
+    "coordinates": {
+      "latitude": -1.3365619,
+      "longitude": 36.6790771
+    }
+  },
+  "THI": {
+    "service_provider": "Thika Road Collectors",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Highway area - safety protocols",
+    "coordinates": {
+      "latitude": -1.2571485,
+      "longitude": 36.8541889
+    }
+  },
+  "MOM": {
+    "service_provider": "Mombasa Road Services",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Major highway - coordinated timing",
+    "coordinates": {
+      "latitude": -1.3206914,
+      "longitude": 36.8398818
+    }
+  },
+  "WAY": {
+    "service_provider": "Waiyaki Way Municipal",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Expressway access - fast collection needed",
+    "coordinates": {
+      "latitude": -1.2616567,
+      "longitude": 36.7255082
+    }
+  },
+  "JOG": {
+    "service_provider": "Jogoo Road Collectors",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Busy corridor - efficient routing",
+    "coordinates": {
+      "latitude": -1.2939085,
+      "longitude": 36.8497595
+    }
+  },
+  "OUT": {
+    "service_provider": "Outering Road Services",
+    "last_collection_date": "2026-03-18",
+    "next_collection_date": "2026-03-19",
+    "special_instructions": "Ring road - circular route optimization",
+    "coordinates": {
+      "latitude": -1.2840209,
+      "longitude": 36.8834776
+    }
+  },
+  "SOB": {
+    "service_provider": "Southern Bypass Municipal",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Bypass area - sparse distribution",
+    "coordinates": {
+      "latitude": -1.3141724,
+      "longitude": 36.8376708
+    }
+  },
+  "NOB": {
+    "service_provider": "Northern Bypass Services",
+    "last_collection_date": "2026-03-17",
+    "next_collection_date": "2026-03-24",
+    "special_instructions": "Bypass corridor - long-distance logistics",
+    "coordinates": {
+      "latitude": -1.2447516,
+      "longitude": 36.8542166
+    }
+  }
+}

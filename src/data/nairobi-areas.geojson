@@ -1,0 +1,845 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nairobi Central Business District",
+        "code": "CBD",
+        "population": 150000,
+        "area_km2": 12.5,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8229, -1.2921]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kibera",
+        "code": "KIB",
+        "population": 250000,
+        "area_km2": 2.5,
+        "type": "informal_settlement"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7977, -1.3167]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eastleigh",
+        "code": "EAS",
+        "population": 200000,
+        "area_km2": 8.2,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8665, -1.2655]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Karen",
+        "code": "KAR",
+        "population": 50000,
+        "area_km2": 15.8,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7590, -1.3210]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Langata",
+        "code": "LAN",
+        "population": 120000,
+        "area_km2": 10.3,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7790, -1.3280]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Westlands",
+        "code": "WES",
+        "population": 180000,
+        "area_km2": 11.2,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8090, -1.2680]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kasarani",
+        "code": "KAS",
+        "population": 160000,
+        "area_km2": 9.8,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8960, -1.2350]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Embakasi",
+        "code": "EMB",
+        "population": 220000,
+        "area_km2": 18.5,
+        "type": "industrial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.9260, -1.2950]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dagoretti",
+        "code": "DAG",
+        "population": 140000,
+        "area_km2": 7.6,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7860, -1.2950]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ruaraka",
+        "code": "RUA",
+        "population": 90000,
+        "area_km2": 6.2,
+        "type": "industrial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8760, -1.2450]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parklands",
+        "code": "PAR",
+        "population": 85000,
+        "area_km2": 5.8,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8160, -1.2550]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "South C",
+        "code": "SC",
+        "population": 110000,
+        "area_km2": 8.4,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.839085265347336, -1.3216608207212899]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "South B",
+        "code": "SB",
+        "population": 95000,
+        "area_km2": 7.2,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8360, -1.3050]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pumwani",
+        "code": "PUM",
+        "population": 75000,
+        "area_km2": 4.5,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8260, -1.2750]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Makadara",
+        "code": "MAK",
+        "population": 130000,
+        "area_km2": 9.1,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8560, -1.2850]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kamukunji",
+        "code": "KAM",
+        "population": 105000,
+        "area_km2": 6.8,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8190, -1.2880]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mathare",
+        "code": "MAT",
+        "population": 180000,
+        "area_km2": 3.1,
+        "type": "informal_settlement"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8490, -1.2650]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Huruma",
+        "code": "HUR",
+        "population": 120000,
+        "area_km2": 2.8,
+        "type": "informal_settlement"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8590, -1.2550]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kawangware",
+        "code": "KAW",
+        "population": 130000,
+        "area_km2": 3.4,
+        "type": "informal_settlement"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7690, -1.2850]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Korogocho",
+        "code": "KOR",
+        "population": 150000,
+        "area_km2": 2.6,
+        "type": "informal_settlement"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.9060, -1.2750]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mukuru",
+        "code": "MUK",
+        "population": 100000,
+        "area_km2": 2.2,
+        "type": "informal_settlement"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8260, -1.3250]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Laini Saba",
+        "code": "LAI",
+        "population": 80000,
+        "area_km2": 1.8,
+        "type": "informal_settlement"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7890, -1.3180]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Riverside",
+        "code": "RIV",
+        "population": 45000,
+        "area_km2": 4.2,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7960, -1.2750]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Highridge",
+        "code": "HIG",
+        "population": 55000,
+        "area_km2": 3.8,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8260, -1.2450]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gigiri",
+        "code": "GIG",
+        "population": 35000,
+        "area_km2": 5.5,
+        "type": "diplomatic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7960, -1.2250]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Muthaiga",
+        "code": "MUT",
+        "population": 28000,
+        "area_km2": 4.8,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8160, -1.2350]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Runda",
+        "code": "RUN",
+        "population": 42000,
+        "area_km2": 6.2,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8360, -1.2150]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kitisuru",
+        "code": "KIT",
+        "population": 38000,
+        "area_km2": 5.8,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8260, -1.2150]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Loresho",
+        "code": "LOR",
+        "population": 32000,
+        "area_km2": 4.5,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8060, -1.2350]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Spring Valley",
+        "code": "SPR",
+        "population": 29000,
+        "area_km2": 3.9,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8160, -1.2450]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kyuna",
+        "code": "KYU",
+        "population": 25000,
+        "area_km2": 3.2,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8060, -1.2450]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kileleshwa",
+        "code": "KIL",
+        "population": 48000,
+        "area_km2": 4.1,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7960, -1.2550]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lavington",
+        "code": "LAV",
+        "population": 52000,
+        "area_km2": 4.8,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7860, -1.2650]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kilimani",
+        "code": "KLM",
+        "population": 58000,
+        "area_km2": 5.2,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7760, -1.2750]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hurlingham",
+        "code": "HUR",
+        "population": 35000,
+        "area_km2": 3.6,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7660, -1.2850]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Upper Hill",
+        "code": "UPH",
+        "population": 25000,
+        "area_km2": 2.8,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8160, -1.2950]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Industrial Area",
+        "code": "IND",
+        "population": 15000,
+        "area_km2": 8.5,
+        "type": "industrial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8360, -1.3150]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Baba Dogo",
+        "code": "BAB",
+        "population": 65000,
+        "area_km2": 2.9,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.9160, -1.2650]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Umoja",
+        "code": "UMO",
+        "population": 85000,
+        "area_km2": 4.2,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.9060, -1.2850]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Donholm",
+        "code": "DON",
+        "population": 75000,
+        "area_km2": 3.8,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8960, -1.2950]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Buruburu",
+        "code": "BUR",
+        "population": 95000,
+        "area_km2": 4.5,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8660, -1.2950]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zimmerman",
+        "code": "ZIM",
+        "population": 55000,
+        "area_km2": 3.2,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.9260, -1.2350]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kahawa",
+        "code": "KAH",
+        "population": 45000,
+        "area_km2": 3.8,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.9360, -1.2250]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Githurai",
+        "code": "GIT",
+        "population": 125000,
+        "area_km2": 5.2,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.9460, -1.2150]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Roysambu",
+        "code": "ROY",
+        "population": 85000,
+        "area_km2": 4.1,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.9160, -1.2150]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mwiki",
+        "code": "MWI",
+        "population": 65000,
+        "area_km2": 3.5,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.9260, -1.2050]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kangemi",
+        "code": "KAN",
+        "population": 75000,
+        "area_km2": 3.8,
+        "type": "informal_settlement"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7760, -1.2350]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Waithaka",
+        "code": "WAI",
+        "population": 55000,
+        "area_km2": 4.2,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7660, -1.2450]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Uthiru",
+        "code": "UTH",
+        "population": 45000,
+        "area_km2": 3.6,
+        "type": "residential"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7560, -1.2550]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kawangware Stage",
+        "code": "KWS",
+        "population": 38000,
+        "area_km2": 2.8,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7690, -1.2750]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Junction",
+        "code": "JUN",
+        "population": 28000,
+        "area_km2": 3.2,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7860, -1.2350]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Adams Arcade",
+        "code": "ADA",
+        "population": 22000,
+        "area_km2": 2.5,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7760, -1.2950]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ngong Road",
+        "code": "NGO",
+        "population": 35000,
+        "area_km2": 4.1,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7660, -1.3050]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Thika Road",
+        "code": "THI",
+        "population": 42000,
+        "area_km2": 4.8,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.9260, -1.2150]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mombasa Road",
+        "code": "MOM",
+        "population": 38000,
+        "area_km2": 4.5,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8460, -1.3250]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Waiyaki Way",
+        "code": "WAI",
+        "population": 32000,
+        "area_km2": 3.9,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.7760, -1.2250]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jogoo Road",
+        "code": "JOG",
+        "population": 28000,
+        "area_km2": 3.2,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8660, -1.3050]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Outering Road",
+        "code": "OUT",
+        "population": 45000,
+        "area_km2": 5.1,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.9060, -1.2550]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Southern Bypass",
+        "code": "SOB",
+        "population": 22000,
+        "area_km2": 2.8,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8260, -1.3350]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Northern Bypass",
+        "code": "NOB",
+        "population": 25000,
+        "area_km2": 3.1,
+        "type": "commercial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [36.8360, -1.1950]
+      }
+    }
+  ]
+}

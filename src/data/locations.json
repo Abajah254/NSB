@@ -1,0 +1,424 @@
+{
+  "locations": [
+    {
+      "id": "cbd",
+      "name": "CBD",
+      "displayName": "Central Business District",
+      "lat": -1.2863575,
+      "lng": 36.8216988
+    },
+    {
+      "id": "kib",
+      "name": "KIB",
+      "displayName": "Kibera",
+      "lat": -1.3113332,
+      "lng": 36.7890001
+    },
+    {
+      "id": "eas",
+      "name": "EAS",
+      "displayName": "Eastlands",
+      "lat": -1.2931882,
+      "lng": 36.8603375
+    },
+    {
+      "id": "kar",
+      "name": "KAR",
+      "displayName": "Karen",
+      "lat": -1.3283746,
+      "lng": 36.7049676
+    },
+    {
+      "id": "lan",
+      "name": "LAN",
+      "displayName": "Langata",
+      "lat": -1.3708746,
+      "lng": 36.8184145
+    },
+    {
+      "id": "wes",
+      "name": "WES",
+      "displayName": "Westlands",
+      "lat": -1.2465281,
+      "lng": 36.7860759
+    },
+    {
+      "id": "kas",
+      "name": "KAS",
+      "displayName": "Kasarani",
+      "lat": -1.2125169,
+      "lng": 36.8829845
+    },
+    {
+      "id": "emb",
+      "name": "EMB",
+      "displayName": "Embakasi",
+      "lat": -1.3076101,
+      "lng": 36.9341765
+    },
+    {
+      "id": "dag",
+      "name": "DAG",
+      "displayName": "Dagoretti",
+      "lat": -1.2835913,
+      "lng": 36.7246656
+    },
+    {
+      "id": "rua",
+      "name": "RUA",
+      "displayName": "Ruaka",
+      "lat": -1.2068595,
+      "lng": 36.788522
+    },
+    {
+      "id": "par",
+      "name": "PAR",
+      "displayName": "Parklands",
+      "lat": -1.2630616,
+      "lng": 36.8106288
+    },
+    {
+      "id": "sc",
+      "name": "SC",
+      "displayName": "South C",
+      "lat": -1.3188367,
+      "lng": 36.8278221
+    },
+    {
+      "id": "sb",
+      "name": "SB",
+      "displayName": "South B",
+      "lat": -1.3141724,
+      "lng": 36.8376708
+    },
+    {
+      "id": "pum",
+      "name": "PUM",
+      "displayName": "Pumwani",
+      "lat": -1.2817979,
+      "lng": 36.8453526
+    },
+    {
+      "id": "mak",
+      "name": "MAK",
+      "displayName": "Makadara",
+      "lat": -1.2952187,
+      "lng": 36.8718614
+    },
+    {
+      "id": "kam",
+      "name": "KAM",
+      "displayName": "Kamukunji",
+      "lat": -1.2778671,
+      "lng": 36.8617054
+    },
+    {
+      "id": "mat",
+      "name": "MAT",
+      "displayName": "Mathare",
+      "lat": -1.2584151,
+      "lng": 36.8712653
+    },
+    {
+      "id": "hur",
+      "name": "HUR",
+      "displayName": "Huruma",
+      "lat": -1.2587253,
+      "lng": 36.8715039
+    },
+    {
+      "id": "kaw",
+      "name": "KAW",
+      "displayName": "Kawangware",
+      "lat": -1.2784631,
+      "lng": 36.751643
+    },
+    {
+      "id": "kor",
+      "name": "KOR",
+      "displayName": "Korogocho",
+      "lat": -1.2517501,
+      "lng": 36.8903088
+    },
+    {
+      "id": "muk",
+      "name": "MUK",
+      "displayName": "Mukuru",
+      "lat": -1.3176821,
+      "lng": 36.8767563
+    },
+    {
+      "id": "lai",
+      "name": "LAI",
+      "displayName": "Laini Saba",
+      "lat": -1.3123483,
+      "lng": 36.7961144
+    },
+    {
+      "id": "riv",
+      "name": "RIV",
+      "displayName": "Riverside",
+      "lat": -1.3120415,
+      "lng": 36.8676185
+    },
+    {
+      "id": "hig",
+      "name": "HIG",
+      "displayName": "Highridge",
+      "lat": -1.2556111,
+      "lng": 36.8065531
+    },
+    {
+      "id": "gig",
+      "name": "GIG",
+      "displayName": "Gigiri",
+      "lat": -1.2325029,
+      "lng": 36.8072952
+    },
+    {
+      "id": "mut",
+      "name": "MUT",
+      "displayName": "Mutuini",
+      "lat": -1.3,
+      "lng": 36.7
+    },
+    {
+      "id": "run",
+      "name": "RUN",
+      "displayName": "Runda",
+      "lat": -1.2182119,
+      "lng": 36.8089887
+    },
+    {
+      "id": "kit",
+      "name": "KIT",
+      "displayName": "Kitisuru",
+      "lat": -1.2403787,
+      "lng": 36.77103
+    },
+    {
+      "id": "lor",
+      "name": "LOR",
+      "displayName": "Lornho",
+      "lat": -1.2849159,
+      "lng": 36.8229876
+    },
+    {
+      "id": "spr",
+      "name": "SPR",
+      "displayName": "Spring Valley",
+      "lat": -1.2533393,
+      "lng": 36.7929369
+    },
+    {
+      "id": "kyu",
+      "name": "KYU",
+      "displayName": "Kyu",
+      "lat": -1.2921,
+      "lng": 36.8219
+    },
+    {
+      "id": "kil",
+      "name": "KIL",
+      "displayName": "Kileleshwa",
+      "lat": -1.2767338,
+      "lng": 36.7879011
+    },
+    {
+      "id": "lav",
+      "name": "LAV",
+      "displayName": "Lavington",
+      "lat": -1.2740678,
+      "lng": 36.7762269
+    },
+    {
+      "id": "klm",
+      "name": "KLM",
+      "displayName": "Kilimani",
+      "lat": -1.2960146,
+      "lng": 36.7817791
+    },
+    {
+      "id": "hur2",
+      "name": "HUR2",
+      "displayName": "Huruma",
+      "lat": -1.2587253,
+      "lng": 36.8715039
+    },
+    {
+      "id": "uph",
+      "name": "UPH",
+      "displayName": "Upper Hill",
+      "lat": -1.2941162,
+      "lng": 36.8129064
+    },
+    {
+      "id": "ind",
+      "name": "IND",
+      "displayName": "Industrial Area",
+      "lat": -1.3045352,
+      "lng": 36.8441856
+    },
+    {
+      "id": "bab",
+      "name": "BAB",
+      "displayName": "Baba Dogo",
+      "lat": -1.2448837,
+      "lng": 36.8715391
+    },
+    {
+      "id": "umo",
+      "name": "UMO",
+      "displayName": "Umoja",
+      "lat": -1.2834369,
+      "lng": 36.8928409
+    },
+    {
+      "id": "don",
+      "name": "DON",
+      "displayName": "Donholm",
+      "lat": -1.2992254,
+      "lng": 36.8886888
+    },
+    {
+      "id": "bur",
+      "name": "BUR",
+      "displayName": "Buruburu",
+      "lat": -1.2861866,
+      "lng": 36.8774336
+    },
+    {
+      "id": "zim",
+      "name": "ZIM",
+      "displayName": "Zimmerman",
+      "lat": -1.2106686,
+      "lng": 36.8963084
+    },
+    {
+      "id": "kah",
+      "name": "KAH",
+      "displayName": "Kahawa",
+      "lat": -1.22445,
+      "lng": 36.7245487
+    },
+    {
+      "id": "git",
+      "name": "GIT",
+      "displayName": "Githurai",
+      "lat": -1.202837,
+      "lng": 36.9168588
+    },
+    {
+      "id": "roy",
+      "name": "ROY",
+      "displayName": "Roysambu",
+      "lat": -1.2188396,
+      "lng": 36.8867392
+    },
+    {
+      "id": "mwi",
+      "name": "MWI",
+      "displayName": "Mwiki",
+      "lat": -1.2327573,
+      "lng": 36.9332678
+    },
+    {
+      "id": "kan",
+      "name": "KAN",
+      "displayName": "Kangemi",
+      "lat": -1.2680073,
+      "lng": 36.7522966
+    },
+    {
+      "id": "wai2",
+      "name": "WAI2",
+      "displayName": "Waithaka",
+      "lat": -1.2833,
+      "lng": 36.7166
+    },
+    {
+      "id": "uth",
+      "name": "UTH",
+      "displayName": "Uthiru",
+      "lat": -1.2606817,
+      "lng": 36.7112127
+    },
+    {
+      "id": "kws",
+      "name": "KWS",
+      "displayName": "Kawangware",
+      "lat": -1.2784631,
+      "lng": 36.751643
+    },
+    {
+      "id": "jun",
+      "name": "JUN",
+      "displayName": "Juja",
+      "lat": -1.269254,
+      "lng": 36.8326241
+    },
+    {
+      "id": "ada",
+      "name": "ADA",
+      "displayName": "Adams Arcade",
+      "lat": -1.3005158,
+      "lng": 36.7791618
+    },
+    {
+      "id": "ngo",
+      "name": "NGO",
+      "displayName": "Ngong",
+      "lat": -1.3365619,
+      "lng": 36.6790771
+    },
+    {
+      "id": "thi",
+      "name": "THI",
+      "displayName": "Thika Road",
+      "lat": -1.2571485,
+      "lng": 36.8541889
+    },
+    {
+      "id": "mom",
+      "name": "MOM",
+      "displayName": "Mombasa Road",
+      "lat": -1.3206914,
+      "lng": 36.8398818
+    },
+    {
+      "id": "way",
+      "name": "WAY",
+      "displayName": "Waiyaki Way",
+      "lat": -1.2616567,
+      "lng": 36.7255082
+    },
+    {
+      "id": "jog",
+      "name": "JOG",
+      "displayName": "Jogoo Road",
+      "lat": -1.2939085,
+      "lng": 36.8497595
+    },
+    {
+      "id": "out",
+      "name": "OUT",
+      "displayName": "Outering Road",
+      "lat": -1.2840209,
+      "lng": 36.8834776
+    },
+    {
+      "id": "sob",
+      "name": "SOB",
+      "displayName": "South B",
+      "lat": -1.3141724,
+      "lng": 36.8376708
+    },
+    {
+      "id": "nob",
+      "name": "NOB",
+      "displayName": "North B",
+      "lat": -1.2447516,
+      "lng": 36.8542166
+    }
+  ]
+}

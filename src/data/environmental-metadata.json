@@ -1,0 +1,602 @@
+{
+  "CBD": {
+    "health_risk_index": 3.2,
+    "environmental_impact": 5.5,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2863575,
+      "longitude": 36.8216988
+    }
+  },
+  "KIB": {
+    "health_risk_index": 8.7,
+    "environmental_impact": 7.8,
+    "flood_risk": "high",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.3113332,
+      "longitude": 36.7890001
+    }
+  },
+  "EAS": {
+    "health_risk_index": 4.5,
+    "environmental_impact": 6.2,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2931882,
+      "longitude": 36.8603375
+    }
+  },
+  "KAR": {
+    "health_risk_index": 2.1,
+    "environmental_impact": 3.8,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.3283746,
+      "longitude": 36.7049676
+    }
+  },
+  "LAN": {
+    "health_risk_index": 3.8,
+    "environmental_impact": 5.2,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.3708746,
+      "longitude": 36.8184145
+    }
+  },
+  "WES": {
+    "health_risk_index": 3.5,
+    "environmental_impact": 5.8,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2465281,
+      "longitude": 36.7860759
+    }
+  },
+  "KAS": {
+    "health_risk_index": 4.2,
+    "environmental_impact": 5.9,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2125169,
+      "longitude": 36.8829845
+    }
+  },
+  "EMB": {
+    "health_risk_index": 6.8,
+    "environmental_impact": 7.2,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.3076101,
+      "longitude": 36.9341765
+    }
+  },
+  "DAG": {
+    "health_risk_index": 4.0,
+    "environmental_impact": 5.5,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2835913,
+      "longitude": 36.7246656
+    }
+  },
+  "RUA": {
+    "health_risk_index": 5.2,
+    "environmental_impact": 6.8,
+    "flood_risk": "low",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2068595,
+      "longitude": 36.788522
+    }
+  },
+  "PAR": {
+    "health_risk_index": 2.8,
+    "environmental_impact": 4.2,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2630616,
+      "longitude": 36.8106288
+    }
+  },
+  "SC": {
+    "health_risk_index": 3.9,
+    "environmental_impact": 5.3,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.3188367,
+      "longitude": 36.8278221
+    }
+  },
+  "SB": {
+    "health_risk_index": 3.6,
+    "environmental_impact": 5.0,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.3141724,
+      "longitude": 36.8376708
+    }
+  },
+  "PUM": {
+    "health_risk_index": 5.8,
+    "environmental_impact": 6.5,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2817979,
+      "longitude": 36.8453526
+    }
+  },
+  "MAK": {
+    "health_risk_index": 4.1,
+    "environmental_impact": 5.6,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2952187,
+      "longitude": 36.8718614
+    }
+  },
+  "KAM": {
+    "health_risk_index": 4.8,
+    "environmental_impact": 5.9,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2778671,
+      "longitude": 36.8617054
+    }
+  },
+  "MAT": {
+    "health_risk_index": 7.2,
+    "environmental_impact": 7.5,
+    "flood_risk": "high",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2584151,
+      "longitude": 36.8712653
+    }
+  },
+  "HUR": {
+    "health_risk_index": 6.9,
+    "environmental_impact": 7.1,
+    "flood_risk": "high",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2587253,
+      "longitude": 36.8715039
+    }
+  },
+  "KAW": {
+    "health_risk_index": 6.5,
+    "environmental_impact": 6.9,
+    "flood_risk": "high",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2784631,
+      "longitude": 36.751643
+    }
+  },
+  "KOR": {
+    "health_risk_index": 7.8,
+    "environmental_impact": 7.6,
+    "flood_risk": "high",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2517501,
+      "longitude": 36.8903088
+    }
+  },
+  "MUK": {
+    "health_risk_index": 7.1,
+    "environmental_impact": 7.3,
+    "flood_risk": "high",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.3176821,
+      "longitude": 36.8767563
+    }
+  },
+  "LAI": {
+    "health_risk_index": 7.5,
+    "environmental_impact": 7.4,
+    "flood_risk": "high",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.3123483,
+      "longitude": 36.7961144
+    }
+  },
+  "RIV": {
+    "health_risk_index": 2.5,
+    "environmental_impact": 3.9,
+    "flood_risk": "medium",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.3120415,
+      "longitude": 36.8676185
+    }
+  },
+  "HIG": {
+    "health_risk_index": 2.7,
+    "environmental_impact": 4.1,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2556111,
+      "longitude": 36.8065531
+    }
+  },
+  "GIG": {
+    "health_risk_index": 1.8,
+    "environmental_impact": 2.9,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2325029,
+      "longitude": 36.8072952
+    }
+  },
+  "MUT": {
+    "health_risk_index": 1.9,
+    "environmental_impact": 3.1,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.3,
+      "longitude": 36.7
+    }
+  },
+  "RUN": {
+    "health_risk_index": 2.3,
+    "environmental_impact": 3.6,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2182119,
+      "longitude": 36.8089887
+    }
+  },
+  "KIT": {
+    "health_risk_index": 2.4,
+    "environmental_impact": 3.7,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2403787,
+      "longitude": 36.77103
+    }
+  },
+  "LOR": {
+    "health_risk_index": 2.2,
+    "environmental_impact": 3.4,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2849159,
+      "longitude": 36.8229876
+    }
+  },
+  "SPR": {
+    "health_risk_index": 2.0,
+    "environmental_impact": 3.2,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2533393,
+      "longitude": 36.7929369
+    }
+  },
+  "KYU": {
+    "health_risk_index": 2.1,
+    "environmental_impact": 3.3,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2921,
+      "longitude": 36.8219
+    }
+  },
+  "KIL": {
+    "health_risk_index": 2.6,
+    "environmental_impact": 4.0,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2767338,
+      "longitude": 36.7879011
+    }
+  },
+  "LAV": {
+    "health_risk_index": 2.3,
+    "environmental_impact": 3.8,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2740678,
+      "longitude": 36.7762269
+    }
+  },
+  "KLM": {
+    "health_risk_index": 2.5,
+    "environmental_impact": 3.9,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2960146,
+      "longitude": 36.7817791
+    }
+  },
+  "HUR2": {
+    "health_risk_index": 2.4,
+    "environmental_impact": 3.7,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2587253,
+      "longitude": 36.8715039
+    }
+  },
+  "UPH": {
+    "health_risk_index": 2.9,
+    "environmental_impact": 4.5,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2941162,
+      "longitude": 36.8129064
+    }
+  },
+  "IND": {
+    "health_risk_index": 5.5,
+    "environmental_impact": 6.9,
+    "flood_risk": "low",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.3045352,
+      "longitude": 36.8441856
+    }
+  },
+  "BAB": {
+    "health_risk_index": 4.3,
+    "environmental_impact": 5.7,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2448837,
+      "longitude": 36.8715391
+    }
+  },
+  "UMO": {
+    "health_risk_index": 4.0,
+    "environmental_impact": 5.4,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2834369,
+      "longitude": 36.8928409
+    }
+  },
+  "DON": {
+    "health_risk_index": 3.9,
+    "environmental_impact": 5.2,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2992254,
+      "longitude": 36.8886888
+    }
+  },
+  "BUR": {
+    "health_risk_index": 3.7,
+    "environmental_impact": 5.1,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2861866,
+      "longitude": 36.8774336
+    }
+  },
+  "ZIM": {
+    "health_risk_index": 3.5,
+    "environmental_impact": 4.9,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2106686,
+      "longitude": 36.8963084
+    }
+  },
+  "KAH": {
+    "health_risk_index": 3.8,
+    "environmental_impact": 5.3,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.22445,
+      "longitude": 36.7245487
+    }
+  },
+  "GIT": {
+    "health_risk_index": 4.6,
+    "environmental_impact": 5.8,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.202837,
+      "longitude": 36.9168588
+    }
+  },
+  "ROY": {
+    "health_risk_index": 3.9,
+    "environmental_impact": 5.2,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2188396,
+      "longitude": 36.8867392
+    }
+  },
+  "MWI": {
+    "health_risk_index": 4.1,
+    "environmental_impact": 5.4,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2327573,
+      "longitude": 36.9332678
+    }
+  },
+  "KAN": {
+    "health_risk_index": 6.2,
+    "environmental_impact": 6.7,
+    "flood_risk": "high",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2680073,
+      "longitude": 36.7522966
+    }
+  },
+  "WAI2": {
+    "health_risk_index": 3.6,
+    "environmental_impact": 5.0,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2833,
+      "longitude": 36.7166
+    }
+  },
+  "UTH": {
+    "health_risk_index": 3.7,
+    "environmental_impact": 5.1,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2606817,
+      "longitude": 36.7112127
+    }
+  },
+  "KWS": {
+    "health_risk_index": 4.2,
+    "environmental_impact": 5.6,
+    "flood_risk": "medium",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2784631,
+      "longitude": 36.751643
+    }
+  },
+  "JUN": {
+    "health_risk_index": 3.0,
+    "environmental_impact": 4.6,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.269254,
+      "longitude": 36.8326241
+    }
+  },
+  "ADA": {
+    "health_risk_index": 2.9,
+    "environmental_impact": 4.4,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.3005158,
+      "longitude": 36.7791618
+    }
+  },
+  "NGO": {
+    "health_risk_index": 3.2,
+    "environmental_impact": 4.8,
+    "flood_risk": "low",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.3365619,
+      "longitude": 36.6790771
+    }
+  },
+  "THI": {
+    "health_risk_index": 3.4,
+    "environmental_impact": 5.0,
+    "flood_risk": "low",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2571485,
+      "longitude": 36.8541889
+    }
+  },
+  "MOM": {
+    "health_risk_index": 3.3,
+    "environmental_impact": 4.9,
+    "flood_risk": "low",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.3206914,
+      "longitude": 36.8398818
+    }
+  },
+  "WAY": {
+    "health_risk_index": 3.1,
+    "environmental_impact": 4.7,
+    "flood_risk": "low",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2616567,
+      "longitude": 36.7255082
+    }
+  },
+  "JOG": {
+    "health_risk_index": 3.0,
+    "environmental_impact": 4.6,
+    "flood_risk": "low",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2939085,
+      "longitude": 36.8497595
+    }
+  },
+  "OUT": {
+    "health_risk_index": 3.5,
+    "environmental_impact": 5.2,
+    "flood_risk": "low",
+    "temperature_zone": "warm",
+    "coordinates": {
+      "latitude": -1.2840209,
+      "longitude": 36.8834776
+    }
+  },
+  "SOB": {
+    "health_risk_index": 2.8,
+    "environmental_impact": 4.3,
+    "flood_risk": "medium",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.3141724,
+      "longitude": 36.8376708
+    }
+  },
+  "NOB": {
+    "health_risk_index": 2.7,
+    "environmental_impact": 4.2,
+    "flood_risk": "medium",
+    "temperature_zone": "temperate",
+    "coordinates": {
+      "latitude": -1.2447516,
+      "longitude": 36.8542166
+    }
+  }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>localStorage Test</title>
+</head>
+<body>
+    <h1>localStorage Test</h1>
+    <button onclick="saveData()">Save Test Data</button>
+    <button onclick="loadData()">Load Test Data</button>
+    <button onclick="clearData()">Clear Data</button>
+    <div id="output"></div>
+    
+    <script>
+        function saveData() {
+            const testData = {
+                trucks: [{id: 1, name: 'Test Truck', driver: 'Test Driver'}],
+                timestamp: new Date().toISOString()
+            };
+            localStorage.setItem('nairobiSmartBinsData', JSON.stringify(testData));
+            document.getElementById('output').innerHTML = '✅ Data saved at ' + new Date().toLocaleTimeString();
+            console.log('Data saved:', testData);
+        }
+        
+        function loadData() {
+            const data = localStorage.getItem('nairobiSmartBinsData');
+            if (data) {
+                const parsed = JSON.parse(data);
+                document.getElementById('output').innerHTML = '✅ Data loaded: ' + JSON.stringify(parsed, null, 2);
+                console.log('Data loaded:', parsed);
+            } else {
+                document.getElementById('output').innerHTML = '❌ No data found';
+                console.log('No data found');
+            }
+        }
+        
+        function clearData() {
+            localStorage.removeItem('nairobiSmartBinsData');
+            document.getElementById('output').innerHTML = '🧹 Data cleared';
+            console.log('Data cleared');
+        }
+        
+        // Check on load
+        window.onload = function() {
+            const data = localStorage.getItem('nairobiSmartBinsData');
+            if (data) {
+                document.getElementById('output').innerHTML = '✅ Found existing data on page load';
+                console.log('Found existing data on load');
+            } else {
+                document.getElementById('output').innerHTML = '❌ No existing data found';
+                console.log('No existing data on load');
+            }
+        };
+    </script>
+</body>
+</html>

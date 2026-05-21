@@ -1,0 +1,662 @@
+{
+  "CBD": {
+    "waste_generation_rate": 8500,
+    "collection_frequency": "daily",
+    "bin_capacity": 15000,
+    "optimal_bin_locations": 45,
+    "collection_efficiency": 92,
+    "coordinates": {
+      "latitude": -1.2863575,
+      "longitude": 36.8216988
+    }
+  },
+  "KIB": {
+    "waste_generation_rate": 12500,
+    "collection_frequency": "weekly",
+    "bin_capacity": 8000,
+    "optimal_bin_locations": 25,
+    "collection_efficiency": 45,
+    "coordinates": {
+      "latitude": -1.3113332,
+      "longitude": 36.7890001
+    }
+  },
+  "EAS": {
+    "waste_generation_rate": 6800,
+    "collection_frequency": "twice_weekly",
+    "bin_capacity": 12000,
+    "optimal_bin_locations": 32,
+    "collection_efficiency": 78,
+    "coordinates": {
+      "latitude": -1.2931882,
+      "longitude": 36.8603375
+    }
+  },
+  "KAR": {
+    "waste_generation_rate": 3200,
+    "collection_frequency": "weekly",
+    "bin_capacity": 8500,
+    "optimal_bin_locations": 18,
+    "collection_efficiency": 88,
+    "coordinates": {
+      "latitude": -1.3283746,
+      "longitude": 36.7049676
+    }
+  },
+  "LAN": {
+    "waste_generation_rate": 4800,
+    "collection_frequency": "weekly",
+    "bin_capacity": 9500,
+    "optimal_bin_locations": 22,
+    "collection_efficiency": 75,
+    "coordinates": {
+      "latitude": -1.3708746,
+      "longitude": 36.8184145
+    }
+  },
+  "WES": {
+    "waste_generation_rate": 7200,
+    "collection_frequency": "daily",
+    "bin_capacity": 13500,
+    "optimal_bin_locations": 38,
+    "collection_efficiency": 85,
+    "coordinates": {
+      "latitude": -1.2465281,
+      "longitude": 36.7860759
+    }
+  },
+  "KAS": {
+    "waste_generation_rate": 5200,
+    "collection_frequency": "twice_weekly",
+    "bin_capacity": 10500,
+    "optimal_bin_locations": 28,
+    "collection_efficiency": 80,
+    "coordinates": {
+      "latitude": -1.2125169,
+      "longitude": 36.8829845
+    }
+  },
+  "EMB": {
+    "waste_generation_rate": 9800,
+    "collection_frequency": "daily",
+    "bin_capacity": 16500,
+    "optimal_bin_locations": 42,
+    "collection_efficiency": 70,
+    "coordinates": {
+      "latitude": -1.3076101,
+      "longitude": 36.9341765
+    }
+  },
+  "DAG": {
+    "waste_generation_rate": 4500,
+    "collection_frequency": "twice_weekly",
+    "bin_capacity": 8800,
+    "optimal_bin_locations": 24,
+    "collection_efficiency": 77,
+    "coordinates": {
+      "latitude": -1.2835913,
+      "longitude": 36.7246656
+    }
+  },
+  "RUA": {
+    "waste_generation_rate": 3800,
+    "collection_frequency": "weekly",
+    "bin_capacity": 7200,
+    "optimal_bin_locations": 20,
+    "collection_efficiency": 68,
+    "coordinates": {
+      "latitude": -1.2068595,
+      "longitude": 36.788522
+    }
+  },
+  "PAR": {
+    "waste_generation_rate": 3600,
+    "collection_frequency": "weekly",
+    "bin_capacity": 6800,
+    "optimal_bin_locations": 19,
+    "collection_efficiency": 82,
+    "coordinates": {
+      "latitude": -1.2630616,
+      "longitude": 36.8106288
+    }
+  },
+  "SC": {
+    "waste_generation_rate": 4200,
+    "collection_frequency": "twice_weekly",
+    "bin_capacity": 8200,
+    "optimal_bin_locations": 23,
+    "collection_efficiency": 76,
+    "coordinates": {
+      "latitude": -1.3188367,
+      "longitude": 36.8278221
+    }
+  },
+  "SB": {
+    "waste_generation_rate": 3800,
+    "collection_frequency": "weekly",
+    "bin_capacity": 7200,
+    "optimal_bin_locations": 21,
+    "collection_efficiency": 79,
+    "coordinates": {
+      "latitude": -1.3141724,
+      "longitude": 36.8376708
+    }
+  },
+  "PUM": {
+    "waste_generation_rate": 3200,
+    "collection_frequency": "weekly",
+    "bin_capacity": 6000,
+    "optimal_bin_locations": 17,
+    "collection_efficiency": 74,
+    "coordinates": {
+      "latitude": -1.2817979,
+      "longitude": 36.8453526
+    }
+  },
+  "MAK": {
+    "waste_generation_rate": 4900,
+    "collection_frequency": "twice_weekly",
+    "bin_capacity": 9200,
+    "optimal_bin_locations": 26,
+    "collection_efficiency": 78,
+    "coordinates": {
+      "latitude": -1.2952187,
+      "longitude": 36.8718614
+    }
+  },
+  "KAM": {
+    "waste_generation_rate": 4100,
+    "collection_frequency": "weekly",
+    "bin_capacity": 7800,
+    "optimal_bin_locations": 22,
+    "collection_efficiency": 75,
+    "coordinates": {
+      "latitude": -1.2778671,
+      "longitude": 36.8617054
+    }
+  },
+  "MAT": {
+    "waste_generation_rate": 6200,
+    "collection_frequency": "twice_weekly",
+    "bin_capacity": 9800,
+    "optimal_bin_locations": 30,
+    "collection_efficiency": 52,
+    "coordinates": {
+      "latitude": -1.2584151,
+      "longitude": 36.8712653
+    }
+  },
+  "HUR": {
+    "waste_generation_rate": 4800,
+    "collection_frequency": "twice_weekly",
+    "bin_capacity": 7500,
+    "optimal_bin_locations": 25,
+    "collection_efficiency": 55,
+    "coordinates": {
+      "latitude": -1.2587253,
+      "longitude": 36.8715039
+    }
+  },
+  "KAW": {
+    "waste_generation_rate": 5200,
+    "collection_frequency": "twice_weekly",
+    "bin_capacity": 8200,
+    "optimal_bin_locations": 27,
+    "collection_efficiency": 58,
+    "coordinates": {
+      "latitude": -1.2784631,
+      "longitude": 36.751643
+    }
+  },
+  "KOR": {
+    "waste_generation_rate": 5800,
+    "collection_frequency": "weekly",
+    "bin_capacity": 8500,
+    "optimal_bin_locations": 28,
+    "collection_efficiency": 48,
+    "coordinates": {
+      "latitude": -1.2517501,
+      "longitude": 36.8903088
+    }
+  },
+  "MUK": {
+    "waste_generation_rate": 4500,
+    "collection_frequency": "weekly",
+    "bin_capacity": 7200,
+    "optimal_bin_locations": 23,
+    "collection_efficiency": 50,
+    "coordinates": {
+      "latitude": -1.3176821,
+      "longitude": 36.8767563
+    }
+  },
+  "LAI": {
+    "waste_generation_rate": 3800,
+    "collection_frequency": "weekly",
+    "bin_capacity": 6200,
+    "optimal_bin_locations": 19,
+    "collection_efficiency": 46,
+    "coordinates": {
+      "latitude": -1.3123483,
+      "longitude": 36.7961144
+    }
+  },
+  "RIV": {
+    "waste_generation_rate": 2800,
+    "collection_frequency": "weekly",
+    "bin_capacity": 5800,
+    "optimal_bin_locations": 16,
+    "collection_efficiency": 83,
+    "coordinates": {
+      "latitude": -1.3120415,
+      "longitude": 36.8676185
+    }
+  },
+  "HIG": {
+    "waste_generation_rate": 3100,
+    "collection_frequency": "weekly",
+    "bin_capacity": 6200,
+    "optimal_bin_locations": 18,
+    "collection_efficiency": 81,
+    "coordinates": {
+      "latitude": -1.2556111,
+      "longitude": 36.8065531
+    }
+  },
+  "GIG": {
+    "waste_generation_rate": 2200,
+    "collection_frequency": "weekly",
+    "bin_capacity": 4800,
+    "optimal_bin_locations": 14,
+    "collection_efficiency": 90,
+    "coordinates": {
+      "latitude": -1.2325029,
+      "longitude": 36.8072952
+    }
+  },
+  "MUT": {
+    "waste_generation_rate": 1900,
+    "collection_frequency": "weekly",
+    "bin_capacity": 4200,
+    "optimal_bin_locations": 12,
+    "collection_efficiency": 87,
+    "coordinates": {
+      "latitude": -1.3,
+      "longitude": 36.7
+    }
+  },
+  "RUN": {
+    "waste_generation_rate": 2600,
+    "collection_frequency": "weekly",
+    "bin_capacity": 5500,
+    "optimal_bin_locations": 15,
+    "collection_efficiency": 85,
+    "coordinates": {
+      "latitude": -1.2182119,
+      "longitude": 36.8089887
+    }
+  },
+  "KIT": {
+    "waste_generation_rate": 2400,
+    "collection_frequency": "weekly",
+    "bin_capacity": 5200,
+    "optimal_bin_locations": 14,
+    "collection_efficiency": 84,
+    "coordinates": {
+      "latitude": -1.2403787,
+      "longitude": 36.77103
+    }
+  },
+  "LOR": {
+    "waste_generation_rate": 2100,
+    "collection_frequency": "weekly",
+    "bin_capacity": 4500,
+    "optimal_bin_locations": 13,
+    "collection_efficiency": 86,
+    "coordinates": {
+      "latitude": -1.2849159,
+      "longitude": 36.8229876
+    }
+  },
+  "SPR": {
+    "waste_generation_rate": 1900,
+    "collection_frequency": "weekly",
+    "bin_capacity": 4100,
+    "optimal_bin_locations": 12,
+    "collection_efficiency": 84,
+    "coordinates": {
+      "latitude": -1.2533393,
+      "longitude": 36.7929369
+    }
+  },
+  "KYU": {
+    "waste_generation_rate": 1700,
+    "collection_frequency": "weekly",
+    "bin_capacity": 3800,
+    "optimal_bin_locations": 11,
+    "collection_efficiency": 82,
+    "coordinates": {
+      "latitude": -1.2921,
+      "longitude": 36.8219
+    }
+  },
+  "KIL": {
+    "waste_generation_rate": 2900,
+    "collection_frequency": "weekly",
+    "bin_capacity": 5800,
+    "optimal_bin_locations": 16,
+    "collection_efficiency": 83,
+    "coordinates": {
+      "latitude": -1.2767338,
+      "longitude": 36.7879011
+    }
+  },
+  "LAV": {
+    "waste_generation_rate": 3100,
+    "collection_frequency": "weekly",
+    "bin_capacity": 6200,
+    "optimal_bin_locations": 17,
+    "collection_efficiency": 85,
+    "coordinates": {
+      "latitude": -1.2740678,
+      "longitude": 36.7762269
+    }
+  },
+  "KLM": {
+    "waste_generation_rate": 3400,
+    "collection_frequency": "weekly",
+    "bin_capacity": 6800,
+    "optimal_bin_locations": 18,
+    "collection_efficiency": 84,
+    "coordinates": {
+      "latitude": -1.2960146,
+      "longitude": 36.7817791
+    }
+  },
+  "HUR2": {
+    "waste_generation_rate": 2100,
+    "collection_frequency": "weekly",
+    "bin_capacity": 4500,
+    "optimal_bin_locations": 13,
+    "collection_efficiency": 82,
+    "coordinates": {
+      "latitude": -1.2587253,
+      "longitude": 36.8715039
+    }
+  },
+  "UPH": {
+    "waste_generation_rate": 1800,
+    "collection_frequency": "daily",
+    "bin_capacity": 4200,
+    "optimal_bin_locations": 12,
+    "collection_efficiency": 88,
+    "coordinates": {
+      "latitude": -1.2941162,
+      "longitude": 36.8129064
+    }
+  },
+  "IND": {
+    "waste_generation_rate": 1200,
+    "collection_frequency": "daily",
+    "bin_capacity": 3200,
+    "optimal_bin_locations": 10,
+    "collection_efficiency": 75,
+    "coordinates": {
+      "latitude": -1.3045352,
+      "longitude": 36.8441856
+    }
+  },
+  "BAB": {
+    "waste_generation_rate": 3200,
+    "collection_frequency": "weekly",
+    "bin_capacity": 6200,
+    "optimal_bin_locations": 17,
+    "collection_efficiency": 77,
+    "coordinates": {
+      "latitude": -1.2448837,
+      "longitude": 36.8715391
+    }
+  },
+  "UMO": {
+    "waste_generation_rate": 3800,
+    "collection_frequency": "weekly",
+    "bin_capacity": 7200,
+    "optimal_bin_locations": 20,
+    "collection_efficiency": 76,
+    "coordinates": {
+      "latitude": -1.2834369,
+      "longitude": 36.8928409
+    }
+  },
+  "DON": {
+    "waste_generation_rate": 3400,
+    "collection_frequency": "weekly",
+    "bin_capacity": 6500,
+    "optimal_bin_locations": 18,
+    "collection_efficiency": 75,
+    "coordinates": {
+      "latitude": -1.2992254,
+      "longitude": 36.8886888
+    }
+  },
+  "BUR": {
+    "waste_generation_rate": 4200,
+    "collection_frequency": "weekly",
+    "bin_capacity": 7800,
+    "optimal_bin_locations": 22,
+    "collection_efficiency": 78,
+    "coordinates": {
+      "latitude": -1.2861866,
+      "longitude": 36.8774336
+    }
+  },
+  "ZIM": {
+    "waste_generation_rate": 2500,
+    "collection_frequency": "weekly",
+    "bin_capacity": 5200,
+    "optimal_bin_locations": 14,
+    "collection_efficiency": 79,
+    "coordinates": {
+      "latitude": -1.2106686,
+      "longitude": 36.8963084
+    }
+  },
+  "KAH": {
+    "waste_generation_rate": 2100,
+    "collection_frequency": "weekly",
+    "bin_capacity": 4800,
+    "optimal_bin_locations": 13,
+    "collection_efficiency": 80,
+    "coordinates": {
+      "latitude": -1.22445,
+      "longitude": 36.7245487
+    }
+  },
+  "GIT": {
+    "waste_generation_rate": 5800,
+    "collection_frequency": "twice_weekly",
+    "bin_capacity": 9800,
+    "optimal_bin_locations": 28,
+    "collection_efficiency": 72,
+    "coordinates": {
+      "latitude": -1.202837,
+      "longitude": 36.9168588
+    }
+  },
+  "ROY": {
+    "waste_generation_rate": 3800,
+    "collection_frequency": "weekly",
+    "bin_capacity": 7200,
+    "optimal_bin_locations": 20,
+    "collection_efficiency": 76,
+    "coordinates": {
+      "latitude": -1.2188396,
+      "longitude": 36.8867392
+    }
+  },
+  "MWI": {
+    "waste_generation_rate": 2900,
+    "collection_frequency": "weekly",
+    "bin_capacity": 5800,
+    "optimal_bin_locations": 16,
+    "collection_efficiency": 74,
+    "coordinates": {
+      "latitude": -1.2327573,
+      "longitude": 36.9332678
+    }
+  },
+  "KAN": {
+    "waste_generation_rate": 3800,
+    "collection_frequency": "twice_weekly",
+    "bin_capacity": 7200,
+    "optimal_bin_locations": 20,
+    "collection_efficiency": 56,
+    "coordinates": {
+      "latitude": -1.2680073,
+      "longitude": 36.7522966
+    }
+  },
+  "WAI2": {
+    "waste_generation_rate": 2800,
+    "collection_frequency": "weekly",
+    "bin_capacity": 5500,
+    "optimal_bin_locations": 15,
+    "collection_efficiency": 78,
+    "coordinates": {
+      "latitude": -1.2833,
+      "longitude": 36.7166
+    }
+  },
+  "UTH": {
+    "waste_generation_rate": 2300,
+    "collection_frequency": "weekly",
+    "bin_capacity": 4800,
+    "optimal_bin_locations": 13,
+    "collection_efficiency": 76,
+    "coordinates": {
+      "latitude": -1.2606817,
+      "longitude": 36.7112127
+    }
+  },
+  "KWS": {
+    "waste_generation_rate": 2100,
+    "collection_frequency": "daily",
+    "bin_capacity": 4200,
+    "optimal_bin_locations": 12,
+    "collection_efficiency": 82,
+    "coordinates": {
+      "latitude": -1.2784631,
+      "longitude": 36.751643
+    }
+  },
+  "JUN": {
+    "waste_generation_rate": 1700,
+    "collection_frequency": "daily",
+    "bin_capacity": 3800,
+    "optimal_bin_locations": 11,
+    "collection_efficiency": 85,
+    "coordinates": {
+      "latitude": -1.269254,
+      "longitude": 36.8326241
+    }
+  },
+  "ADA": {
+    "waste_generation_rate": 1400,
+    "collection_frequency": "daily",
+    "bin_capacity": 3200,
+    "optimal_bin_locations": 10,
+    "collection_efficiency": 83,
+    "coordinates": {
+      "latitude": -1.3005158,
+      "longitude": 36.7791618
+    }
+  },
+  "NGO": {
+    "waste_generation_rate": 2200,
+    "collection_frequency": "daily",
+    "bin_capacity": 4800,
+    "optimal_bin_locations": 13,
+    "collection_efficiency": 84,
+    "coordinates": {
+      "latitude": -1.3365619,
+      "longitude": 36.6790771
+    }
+  },
+  "THI": {
+    "waste_generation_rate": 2600,
+    "collection_frequency": "daily",
+    "bin_capacity": 5500,
+    "optimal_bin_locations": 15,
+    "collection_efficiency": 86,
+    "coordinates": {
+      "latitude": -1.2571485,
+      "longitude": 36.8541889
+    }
+  },
+  "MOM": {
+    "waste_generation_rate": 2400,
+    "collection_frequency": "daily",
+    "bin_capacity": 5200,
+    "optimal_bin_locations": 14,
+    "collection_efficiency": 85,
+    "coordinates": {
+      "latitude": -1.3206914,
+      "longitude": 36.8398818
+    }
+  },
+  "WAY": {
+    "waste_generation_rate": 2000,
+    "collection_frequency": "daily",
+    "bin_capacity": 4500,
+    "optimal_bin_locations": 12,
+    "collection_efficiency": 84,
+    "coordinates": {
+      "latitude": -1.2616567,
+      "longitude": 36.7255082
+    }
+  },
+  "JOG": {
+    "waste_generation_rate": 1800,
+    "collection_frequency": "daily",
+    "bin_capacity": 4000,
+    "optimal_bin_locations": 11,
+    "collection_efficiency": 83,
+    "coordinates": {
+      "latitude": -1.2939085,
+      "longitude": 36.8497595
+    }
+  },
+  "OUT": {
+    "waste_generation_rate": 2800,
+    "collection_frequency": "daily",
+    "bin_capacity": 5800,
+    "optimal_bin_locations": 16,
+    "collection_efficiency": 87,
+    "coordinates": {
+      "latitude": -1.2840209,
+      "longitude": 36.8834776
+    }
+  },
+  "SOB": {
+    "waste_generation_rate": 1400,
+    "collection_frequency": "daily",
+    "bin_capacity": 3200,
+    "optimal_bin_locations": 10,
+    "collection_efficiency": 82,
+    "coordinates": {
+      "latitude": -1.3141724,
+      "longitude": 36.8376708
+    }
+  },
+  "NOB": {
+    "waste_generation_rate": 1600,
+    "collection_frequency": "daily",
+    "bin_capacity": 3600,
+    "optimal_bin_locations": 11,
+    "collection_efficiency": 84,
+    "coordinates": {
+      "latitude": -1.2447516,
+      "longitude": 36.8542166
+    }
+  }
+}

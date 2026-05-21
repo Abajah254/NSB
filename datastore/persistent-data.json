@@ -1,0 +1,13 @@
+{
+  "bins": [],
+  "trucks": [],
+  "mwanainchiSubmissions": [],
+  "collectedToday": 0,
+  "nextTruckId": 5,
+  "lastSaved": null,
+  "metadata": {
+    "version": "1.0",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "description": "Persistent data storage for Nairobi Smart Bins system"
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "CBD": {
+    "accessibility": "good",
+    "traffic_density": "high",
+    "distance_to_landfill": 25,
+    "coordinates": {
+      "latitude": -1.2863575,
+      "longitude": 36.8216988
+    }
+  },
+  "KIB": {
+    "accessibility": "poor",
+    "traffic_density": "medium",
+    "distance_to_landfill": 18,
+    "coordinates": {
+      "latitude": -1.3113332,
+      "longitude": 36.7890001
+    }
+  },
+  "EAS": {
+    "accessibility": "moderate",
+    "traffic_density": "high",
+    "distance_to_landfill": 22,
+    "coordinates": {
+      "latitude": -1.2931882,
+      "longitude": 36.8603375
+    }
+  },
+  "KAR": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 32,
+    "coordinates": {
+      "latitude": -1.3283746,
+      "longitude": 36.7049676
+    }
+  },
+  "LAN": {
+    "accessibility": "good",
+    "traffic_density": "medium",
+    "distance_to_landfill": 28,
+    "coordinates": {
+      "latitude": -1.3708746,
+      "longitude": 36.8184145
+    }
+  },
+  "WES": {
+    "accessibility": "good",
+    "traffic_density": "high",
+    "distance_to_landfill": 20,
+    "coordinates": {
+      "latitude": -1.2465281,
+      "longitude": 36.7860759
+    }
+  },
+  "KAS": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 15,
+    "coordinates": {
+      "latitude": -1.2125169,
+      "longitude": 36.8829845
+    }
+  },
+  "EMB": {
+    "accessibility": "good",
+    "traffic_density": "high",
+    "distance_to_landfill": 12,
+    "coordinates": {
+      "latitude": -1.3076101,
+      "longitude": 36.9341765
+    }
+  },
+  "DAG": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 24,
+    "coordinates": {
+      "latitude": -1.2835913,
+      "longitude": 36.7246656
+    }
+  },
+  "RUA": {
+    "accessibility": "good",
+    "traffic_density": "medium",
+    "distance_to_landfill": 14,
+    "coordinates": {
+      "latitude": -1.2068595,
+      "longitude": 36.788522
+    }
+  },
+  "PAR": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 21,
+    "coordinates": {
+      "latitude": -1.2630616,
+      "longitude": 36.8106288
+    }
+  },
+  "SC": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 26,
+    "coordinates": {
+      "latitude": -1.3188367,
+      "longitude": 36.8278221
+    }
+  },
+  "SB": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 25,
+    "coordinates": {
+      "latitude": -1.3141724,
+      "longitude": 36.8376708
+    }
+  },
+  "PUM": {
+    "accessibility": "moderate",
+    "traffic_density": "high",
+    "distance_to_landfill": 19,
+    "coordinates": {
+      "latitude": -1.2817979,
+      "longitude": 36.8453526
+    }
+  },
+  "MAK": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 23,
+    "coordinates": {
+      "latitude": -1.2952187,
+      "longitude": 36.8718614
+    }
+  },
+  "KAM": {
+    "accessibility": "moderate",
+    "traffic_density": "high",
+    "distance_to_landfill": 20,
+    "coordinates": {
+      "latitude": -1.2778671,
+      "longitude": 36.8617054
+    }
+  },
+  "MAT": {
+    "accessibility": "poor",
+    "traffic_density": "high",
+    "distance_to_landfill": 17,
+    "coordinates": {
+      "latitude": -1.2584151,
+      "longitude": 36.8712653
+    }
+  },
+  "HUR": {
+    "accessibility": "poor",
+    "traffic_density": "medium",
+    "distance_to_landfill": 16,
+    "coordinates": {
+      "latitude": -1.2587253,
+      "longitude": 36.8715039
+    }
+  },
+  "KAW": {
+    "accessibility": "poor",
+    "traffic_density": "medium",
+    "distance_to_landfill": 22,
+    "coordinates": {
+      "latitude": -1.2784631,
+      "longitude": 36.751643
+    }
+  },
+  "KOR": {
+    "accessibility": "poor",
+    "traffic_density": "medium",
+    "distance_to_landfill": 13,
+    "coordinates": {
+      "latitude": -1.2517501,
+      "longitude": 36.8903088
+    }
+  },
+  "MUK": {
+    "accessibility": "poor",
+    "traffic_density": "high",
+    "distance_to_landfill": 21,
+    "coordinates": {
+      "latitude": -1.3176821,
+      "longitude": 36.8767563
+    }
+  },
+  "LAI": {
+    "accessibility": "poor",
+    "traffic_density": "medium",
+    "distance_to_landfill": 19,
+    "coordinates": {
+      "latitude": -1.3123483,
+      "longitude": 36.7961144
+    }
+  },
+  "RIV": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 24,
+    "coordinates": {
+      "latitude": -1.3120415,
+      "longitude": 36.8676185
+    }
+  },
+  "HIG": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 22,
+    "coordinates": {
+      "latitude": -1.2556111,
+      "longitude": 36.8065531
+    }
+  },
+  "GIG": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 30,
+    "coordinates": {
+      "latitude": -1.2325029,
+      "longitude": 36.8072952
+    }
+  },
+  "MUT": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 28,
+    "coordinates": {
+      "latitude": -1.3,
+      "longitude": 36.7
+    }
+  },
+  "RUN": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 26,
+    "coordinates": {
+      "latitude": -1.2182119,
+      "longitude": 36.8089887
+    }
+  },
+  "KIT": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 27,
+    "coordinates": {
+      "latitude": -1.2403787,
+      "longitude": 36.77103
+    }
+  },
+  "LOR": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 25,
+    "coordinates": {
+      "latitude": -1.2849159,
+      "longitude": 36.8229876
+    }
+  },
+  "SPR": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 23,
+    "coordinates": {
+      "latitude": -1.2533393,
+      "longitude": 36.7929369
+    }
+  },
+  "KYU": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 24,
+    "coordinates": {
+      "latitude": -1.2921,
+      "longitude": 36.8219
+    }
+  },
+  "KIL": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 22,
+    "coordinates": {
+      "latitude": -1.2767338,
+      "longitude": 36.7879011
+    }
+  },
+  "LAV": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 21,
+    "coordinates": {
+      "latitude": -1.2740678,
+      "longitude": 36.7762269
+    }
+  },
+  "KLM": {
+    "accessibility": "good",
+    "traffic_density": "medium",
+    "distance_to_landfill": 20,
+    "coordinates": {
+      "latitude": -1.2960146,
+      "longitude": 36.7817791
+    }
+  },
+  "HUR2": {
+    "accessibility": "good",
+    "traffic_density": "low",
+    "distance_to_landfill": 19,
+    "coordinates": {
+      "latitude": -1.2587253,
+      "longitude": 36.8715039
+    }
+  },
+  "UPH": {
+    "accessibility": "good",
+    "traffic_density": "medium",
+    "distance_to_landfill": 18,
+    "coordinates": {
+      "latitude": -1.2941162,
+      "longitude": 36.8129064
+    }
+  },
+  "IND": {
+    "accessibility": "good",
+    "traffic_density": "high",
+    "distance_to_landfill": 16,
+    "coordinates": {
+      "latitude": -1.3045352,
+      "longitude": 36.8441856
+    }
+  },
+  "BAB": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 11,
+    "coordinates": {
+      "latitude": -1.2448837,
+      "longitude": 36.8715391
+    }
+  },
+  "UMO": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 13,
+    "coordinates": {
+      "latitude": -1.2834369,
+      "longitude": 36.8928409
+    }
+  },
+  "DON": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 14,
+    "coordinates": {
+      "latitude": -1.2992254,
+      "longitude": 36.8886888
+    }
+  },
+  "BUR": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 15,
+    "coordinates": {
+      "latitude": -1.2861866,
+      "longitude": 36.8774336
+    }
+  },
+  "ZIM": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 10,
+    "coordinates": {
+      "latitude": -1.2106686,
+      "longitude": 36.8963084
+    }
+  },
+  "KAH": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 9,
+    "coordinates": {
+      "latitude": -1.22445,
+      "longitude": 36.7245487
+    }
+  },
+  "GIT": {
+    "accessibility": "moderate",
+    "traffic_density": "high",
+    "distance_to_landfill": 8,
+    "coordinates": {
+      "latitude": -1.202837,
+      "longitude": 36.9168588
+    }
+  },
+  "ROY": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 12,
+    "coordinates": {
+      "latitude": -1.2188396,
+      "longitude": 36.8867392
+    }
+  },
+  "MWI": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 13,
+    "coordinates": {
+      "latitude": -1.2327573,
+      "longitude": 36.9332678
+    }
+  },
+  "KAN": {
+    "accessibility": "poor",
+    "traffic_density": "medium",
+    "distance_to_landfill": 21,
+    "coordinates": {
+      "latitude": -1.2680073,
+      "longitude": 36.7522966
+    }
+  },
+  "WAI2": {
+    "accessibility": "moderate",
+    "traffic_density": "low",
+    "distance_to_landfill": 23,
+    "coordinates": {
+      "latitude": -1.2833,
+      "longitude": 36.7166
+    }
+  },
+  "UTH": {
+    "accessibility": "moderate",
+    "traffic_density": "low",
+    "distance_to_landfill": 25,
+    "coordinates": {
+      "latitude": -1.2606817,
+      "longitude": 36.7112127
+    }
+  },
+  "KWS": {
+    "accessibility": "moderate",
+    "traffic_density": "medium",
+    "distance_to_landfill": 22,
+    "coordinates": {
+      "latitude": -1.2784631,
+      "longitude": 36.751643
+    }
+  },
+  "JUN": {
+    "accessibility": "good",
+    "traffic_density": "medium",
+    "distance_to_landfill": 20,
+    "coordinates": {
+      "latitude": -1.269254,
+      "longitude": 36.8326241
+    }
+  },
+  "ADA": {
+    "accessibility": "good",
+    "traffic_density": "medium",
+    "distance_to_landfill": 19,
+    "coordinates": {
+      "latitude": -1.3005158,
+      "longitude": 36.7791618
+    }
+  },
+  "NGO": {
+    "accessibility": "good",
+    "traffic_density": "high",
+    "distance_to_landfill": 18,
+    "coordinates": {
+      "latitude": -1.3365619,
+      "longitude": 36.6790771
+    }
+  },
+  "THI": {
+    "accessibility": "good",
+    "traffic_density": "high",
+    "distance_to_landfill": 7,
+    "coordinates": {
+      "latitude": -1.2571485,
+      "longitude": 36.8541889
+    }
+  },
+  "MOM": {
+    "accessibility": "good",
+    "traffic_density": "high",
+    "distance_to_landfill": 17,
+    "coordinates": {
+      "latitude": -1.3206914,
+      "longitude": 36.8398818
+    }
+  },
+  "WAY": {
+    "accessibility": "good",
+    "traffic_density": "high",
+    "distance_to_landfill": 16,
+    "coordinates": {
+      "latitude": -1.2616567,
+      "longitude": 36.7255082
+    }
+  },
+  "JOG": {
+    "accessibility": "good",
+    "traffic_density": "high",
+    "distance_to_landfill": 15,
+    "coordinates": {
+      "latitude": -1.2939085,
+      "longitude": 36.8497595
+    }
+  },
+  "OUT": {
+    "accessibility": "good",
+    "traffic_density": "high",
+    "distance_to_landfill": 14,
+    "coordinates": {
+      "latitude": -1.2840209,
+      "longitude": 36.8834776
+    }
+  },
+  "SOB": {
+    "accessibility": "good",
+    "traffic_density": "medium",
+    "distance_to_landfill": 27,
+    "coordinates": {
+      "latitude": -1.3141724,
+      "longitude": 36.8376708
+    }
+  },
+  "NOB": {
+    "accessibility": "good",
+    "traffic_density": "medium",
+    "distance_to_landfill": 29,
+    "coordinates": {
+      "latitude": -1.2447516,
+      "longitude": 36.8542166
+    }
+  }
+}
